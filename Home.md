@@ -1,4 +1,4 @@
-# ### **Welcome to the Maptor wiki!**
+# **Welcome to the Maptor wiki!**
 
 Maptor can be downloaded easily from following link  <br>
 link abc.xyx   <br>
