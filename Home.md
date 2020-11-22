@@ -1,9 +1,9 @@
-Welcome to the Maptor wiki!
+### **Welcome to the Maptor wiki!**
 
-Maptor can be dowloaded easily from folowing link 
-link .....
+Maptor can be downloaded easily from following link  <br>
+link abc.xyx   <br>
 
-Maptor is a simple .exe file which  can be deployed on your local PC.
-It is a regression & classification software used on remote sensing images.
+Maptor is a simple .exe file which  can be deployed on your local PC. <br>
+It is a regression & classification software used on remote sensing images. <br>
 
-Developed undersupervision of Dr.Florian Beyer at University of Rostock.
+Developed under supervision of Dr.Florian Beyer at University of Rostock.<br>
